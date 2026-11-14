@@ -1,3 +1,3 @@
-// AIINS-2618 seed 10
-export const value10 = 10;
-export function f10(x: number): number { return x * 11; }
+// AIINS-2618 seed 16
+export const value16 = 16;
+export function f16(x: number): number { return x * 17; }
